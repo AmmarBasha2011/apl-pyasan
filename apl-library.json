@@ -1,0 +1,20 @@
+{
+  "name": "pyasan",
+  "package": "pyasan",
+  "version": "1.0.0",
+  "title": "مكتبة pyasan للغة APL",
+  "description": "مكتبة pyasan للغة APL. كلمات عربية للغة APL تلف حزمة pyasan.",
+  "entry": "pyasan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyasan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyasan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyasan"
+}
